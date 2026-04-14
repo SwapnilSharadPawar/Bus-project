@@ -1,0 +1,4 @@
+[10-Oct-2023 07:54:34 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/wjjvwdjx/public_html/project.smarttechsoft.in/buspass/admin/getdata.php on line 16
+[10-Oct-2023 07:54:59 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/wjjvwdjx/public_html/project.smarttechsoft.in/buspass/admin/getdata.php on line 16
+[25-Dec-2023 12:09:58 UTC] PHP Parse error:  syntax error, unexpected '}', expecting end of file in /home/wjjvwdjx/public_html/project.smarttechsoft.in/buspass/admin/passverfication.php on line 180
+[01-Feb-2024 08:24:53 UTC] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/wjjvwdjx/public_html/project.smarttechsoft.in/buspass/admin/passprint.php on line 99
